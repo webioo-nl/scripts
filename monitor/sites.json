@@ -3,5 +3,10 @@
     "naam": "Winkelaar – eenmanszaak of bv calculator",
     "url": "https://www.winkelaar.nl/eenmanszaak-of-bv-calculator",
     "verwacht": ["winkelaar/rates-2026.js", "winkelaar/calculator.js"]
+  },
+  {
+    "naam": "Debby Hooijschuur – homepage (weeswoorden)",
+    "url": "https://www.debbyhooijschuur.nl/",
+    "verwacht": ["shared/weeswoorden.js", "shared/weeswoorden.css"]
   }
 ]
